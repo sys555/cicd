@@ -15,3 +15,7 @@ and then choose `flask` as template.
 
 # example constant variable
 NAME = "cicd"
+
+def add(a, b):
+    """Return the sum of a and b."""
+    return a + b
